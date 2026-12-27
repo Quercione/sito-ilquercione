@@ -5,12 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Il Quercione Assisi</title>
 <meta name="description" content="Agriturismo Il Quercione a Rivotorto di Assisi: tre appartamenti indipendenti con giardino e vista su Assisi, a 4 km dalla Basilica di San Francesco. Prenota direttamente.">
-<link rel="canonical" href="https://www.ilquercione.it/">
+<link rel="canonical" href="https://ilquercione.it/">
+<link rel="alternate" hreflang="it" href="https://ilquercione.it/">
+<link rel="alternate" hreflang="en" href="https://ilquercione.it/en/">
+<link rel="alternate" hreflang="x-default" href="https://ilquercione.it/">
 <meta property="og:title" content="Il Quercione – Appartamenti in agriturismo ad Assisi">
 <meta property="og:description" content="Tre appartamenti nella campagna di Rivotorto, con giardino e vista su Assisi.">
-<meta property="og:image" content="https://www.ilquercione.it/img/drone-assisi.jpg">
+<meta property="og:image" content="https://ilquercione.it/img/drone-assisi.jpg">
 <meta property="og:type" content="website">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Il Quercione Agriturismo","description":"Tre appartamenti indipendenti con giardino a Rivotorto, ai piedi di Assisi.","url":"https://www.ilquercione.it/","image":"https://www.ilquercione.it/img/drone-assisi.jpg","telephone":"+39 353 454 3991","email":"ilquercione@icloud.com","address":{"@type":"PostalAddress","streetAddress":"Via San Petrignano 3","addressLocality":"Assisi","postalCode":"06081","addressRegion":"PG","addressCountry":"IT"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Wi-Fi gratuito","value":true},{"@type":"LocationFeatureSpecification","name":"Parcheggio privato","value":true},{"@type":"LocationFeatureSpecification","name":"Giardino","value":true}],"sameAs":["https://www.instagram.com/il_quercione_assisi/","https://www.facebook.com/ilquercione"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Il Quercione Agriturismo","description":"Tre appartamenti indipendenti con giardino a Rivotorto, ai piedi di Assisi.","url":"https://ilquercione.it/","image":"https://ilquercione.it/img/drone-assisi.jpg","telephone":"+39 353 454 3991","email":"ilquercione@icloud.com","address":{"@type":"PostalAddress","streetAddress":"Via San Petrignano 3","addressLocality":"Assisi","postalCode":"06081","addressRegion":"PG","addressCountry":"IT"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Wi-Fi gratuito","value":true},{"@type":"LocationFeatureSpecification","name":"Parcheggio privato","value":true},{"@type":"LocationFeatureSpecification","name":"Giardino","value":true}],"sameAs":["https://www.instagram.com/il_quercione_assisi/","https://www.facebook.com/ilquercione"]}</script>
 <meta name="claude:search" content="Sito di un agriturismo con tre appartamenti nella campagna sotto Assisi, in Umbria. Si guardano le foto degli alloggi e degli spazi esterni, le distanze dai dintorni e si prepara una richiesta di disponibilità via WhatsApp o email. Stile elegante da rivista di viaggio: grandi fotografie, titoli serif, verde oliva scuro e dettagli ottone, in italiano e inglese.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
@@ -45,8 +48,8 @@ p{margin:0 0 1em;max-width:62ch}a{color:inherit}img{max-width:100%;display:block
 .top{position:relative;z-index:2;display:flex;align-items:center;gap:24px;flex-wrap:wrap;padding:22px max(5vw,16px);align-self:start}
 .logo{font:500 28px "Cormorant Garamond",serif;text-decoration:none;margin-right:auto}
 .nav{display:flex;gap:28px}.nav a{text-decoration:none;font-size:15px;opacity:.92}.nav a:hover{opacity:1;color:#e8cf9f}
-.lang{display:flex;gap:2px}.lang button{background:none;border:0;color:#fff;font:500 14px Jost,sans-serif;min-width:44px;min-height:44px;cursor:pointer;opacity:.6}
-.lang button[aria-pressed=true]{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.lang{display:flex;gap:2px}.lang a{display:grid;place-items:center;color:#fff;text-decoration:none;font:500 14px Jost,sans-serif;min-width:44px;min-height:44px;opacity:.6}
+.lang a[aria-current=page]{opacity:1;text-decoration:underline;text-underline-offset:6px}
 .hcopy{position:relative;z-index:2;align-self:end;padding:0 max(5vw,16px) clamp(40px,7vw,88px);max-width:1240px;width:100%;margin-inline:auto}
 .hcopy h1{font-size:clamp(52px,9vw,124px);line-height:.95;margin-bottom:.25em}
 .hcopy h1 em{font-style:italic}
@@ -65,7 +68,7 @@ p{margin:0 0 1em;max-width:62ch}a{color:inherit}img{max-width:100%;display:block
       <a href="#vedere"><span lang="it">Cosa vedere</span><span lang="en">Things to see</span></a>
       <a href="#contatti"><span lang="it">Contatti</span><span lang="en">Contact</span></a>
     </nav>
-    <div class="lang" role="group" aria-label="Lingua / Language"><button id="l-it" aria-pressed="true">IT</button><button id="l-en" aria-pressed="false">EN</button></div>
+    <div class="lang" role="group" aria-label="Lingua / Language"><a id="l-it" href="/" hreflang="it">IT</a><a id="l-en" href="/en/" hreflang="en">EN</a></div>
   </div>
   <div class="hcopy">
     <h1><span lang="it">Sotto Assisi,<br><em>in campagna</em></span><span lang="en">Below Assisi,<br><em>in the country</em></span></h1>
@@ -326,7 +329,7 @@ footer .logo{font:500 26px "Cormorant Garamond",serif;color:#efebe2}
 <footer>
   <div class="wrap">
     <span class="logo">Il Quercione</span>
-    <span>Via San Petrignano 3, Rivotorto di Assisi · CIN: <span lang="it">da inserire</span><span lang="en">to be added</span></span>
+    <span>Via San Petrignano 3, Rivotorto di Assisi · CIN IT054001B501006648 · P.IVA 03965520541</span>
     <span><a href="privacy.html" style="color:inherit">Privacy</a> · © 2026</span>
   </div>
 </footer>
@@ -399,24 +402,26 @@ const see=[["Assisi","Assisi","La Basilica di San Francesco con gli affreschi di
 document.getElementById("see").innerHTML=see.map(x=>`<article><h3>${B(x[0],x[1])}</h3><p>${B(x[2],x[3])}</p></article>`).join("");
 const info=[
  ["Check-in","Check-in","Dalle 14:30 alle 18:30. Siamo flessibili: l'orario si concorda con noi.","From 2:30 to 6:30 pm. We're flexible: just agree the time with us."],
+ ["Check-out","Check-out","Entro le 10:00.","By 10:00 am."],
  ["Soggiorno minimo","Minimum stay","2 notti","2 nights"],
  ["Prenotazione diretta","Booking direct","Caparra del 50%, saldo all'arrivo.","50% deposit, balance on arrival."],
- ["Cancellazione","Cancellation","Gratuita fino a 14 giorni prima dell'arrivo.","Free up to 14 days before arrival."],
- ["Tassa di soggiorno","Tourist tax","3 € a persona a notte dai 12 anni in su, per massimo 3 notti.","€3 per person per night from age 12, up to 3 nights."],
+ ["Cancellazione","Cancellation","Gratuita fino a 14 giorni prima dell'arrivo, con restituzione della caparra. Dopo, la caparra non è rimborsabile, ma può diventare un buono per un futuro soggiorno.","Free up to 14 days before arrival, with the deposit refunded. After that the deposit is non-refundable, but it can become a voucher for a future stay."],
+ ["Tassa di soggiorno","Tourist tax","Già inclusa nel prezzo: nessun costo in più.","Already included in the price: no extra cost."],
  ["Animali","Pets","Ammessi animali di piccola taglia, su richiesta.","Small pets welcome on request."],
  ["Piano","Floor","Gli appartamenti si trovano al secondo piano.","The apartments are on the second floor."],
+ ["Colazione","Breakfast","Non inclusa: in ogni appartamento c'è la cucina attrezzata.","Not included: every apartment has a fully equipped kitchen."],
+ ["Fumo","Smoking","Non si fuma negli appartamenti; c'è il terrazzo esterno comune.","No smoking inside; there is a shared outdoor terrace."],
  ["Lingue","Languages","Italiano e inglese di base.","Italian and basic English."]];
-document.getElementById("infoGrid").innerHTML=[info.slice(0,4),info.slice(4)].map(col=>`<dl>${col.map(r=>`<div class="it"><dt>${B(r[0],r[1])}</dt><dd>${B(r[2],r[3])}</dd></div>`).join("")}</dl>`).join("");
+document.getElementById("infoGrid").innerHTML=[info.slice(0,5),info.slice(5)].map(col=>`<dl>${col.map(r=>`<div class="it"><dt>${B(r[0],r[1])}</dt><dd>${B(r[2],r[3])}</dd></div>`).join("")}</dl>`).join("");
 const amen=[["Aria condizionata","Air conditioning"],["Riscaldamento","Heating"],["Wi-Fi gratuito","Free Wi-Fi"],["Lenzuola e asciugamani","Bed linen and towels"],["Macchina del caffè","Coffee machine"],["Culla e seggiolone","Cot and high chair"],["Parcheggio privato","Private parking"],["Giardino e pergola","Garden and pergola"]];
 document.getElementById("amen").innerHTML=amen.map(x=>`<span>${B(x[0],x[1])}</span>`).join("");
 {const fab=document.getElementById("fab"),vis={hero:true,ct:false};
 const upd=()=>fab.classList.toggle("on",!vis.hero&&!vis.ct);
 const fabObs=new IntersectionObserver(es=>{es.forEach(e=>{vis[e.target.id==="top"?"hero":"ct"]=e.isIntersecting});upd()},{threshold:0.05});
 fabObs.observe(document.getElementById("top"));fabObs.observe(document.getElementById("contatti"));}
-const root=document.documentElement,bi=document.getElementById("l-it"),be=document.getElementById("l-en");
-const setL=l=>{const ao=document.querySelector("#apt option[value='']");if(ao)ao.textContent=l==="en"?"Choose an apartment":"Scegli l'alloggio";const po=document.querySelectorAll("#pet option");if(po.length){po[0].textContent="No";po[1].textContent=l==="en"?"Yes, small size":"Sì, di piccola taglia"}root.dataset.lang=l;root.lang=l;bi.setAttribute("aria-pressed",l==="it");be.setAttribute("aria-pressed",l==="en");try{localStorage.setItem("q-lang",l)}catch(e){}};
-bi.addEventListener("click",()=>setL("it"));be.addEventListener("click",()=>setL("en"));
-try{const s=localStorage.getItem("q-lang");if(s)setL(s)}catch(e){}
+const root=document.documentElement;
+const setL=l=>{const ao=document.querySelector("#apt option[value='']");if(ao)ao.textContent=l==="en"?"Choose an apartment":"Scegli l'alloggio";const po=document.querySelectorAll("#pet option");if(po.length){po[0].textContent="No";po[1].textContent=l==="en"?"Yes, small size":"Sì, di piccola taglia"}document.getElementById(l==="en"?"l-en":"l-it").setAttribute("aria-current","page")};
+setL(root.dataset.lang);
 
 const lb=document.getElementById("lb"),tr=document.getElementById("lbTrack"),lbN=document.getElementById("lbN");
 let cur=0,tot=0,last=null;
