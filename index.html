@@ -162,8 +162,8 @@ p{margin:0 0 1em;max-width:62ch}a{color:inherit}img{max-width:100%;display:block
 .mosaic button{border:0;padding:0;margin:0;background:none;cursor:zoom-in;overflow:hidden;position:relative}
 .mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.mosaic button:hover img{transform:scale(1.04)}
 .mosaic em{position:absolute;left:12px;bottom:10px;color:#fff;font:italic 500 21px "Cormorant Garamond",serif;text-shadow:0 1px 10px #0008}
-.m1{grid-column:span 4;grid-row:span 2}.m2{grid-column:span 2;grid-row:span 2}.m3,.m4,.m5{grid-column:span 2;grid-row:span 1}
-@media(max-width:700px){.spazi .head{grid-template-columns:minmax(0,1fr)}.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.m1{grid-column:span 2;grid-row:span 2}.m2{grid-column:span 1;grid-row:span 2}.m3{grid-column:span 1}.m4{grid-column:span 1}.m5{grid-column:span 2}}
+.m1{grid-column:span 6;grid-row:span 3}.m1 em{font-size:clamp(24px,2.6vw,34px);left:22px;bottom:18px}.m2,.m3,.m4{grid-column:span 2;grid-row:span 2}
+@media(max-width:700px){.spazi .head{grid-template-columns:minmax(0,1fr)}.mosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}.m1{grid-column:span 2;grid-row:span 2}.m2{grid-column:span 1;grid-row:span 2}.m3{grid-column:span 1;grid-row:span 2}.m4{grid-column:span 2;grid-row:span 1}}
 </style>
 <section class="band spazi" id="spazi">
   <div class="wrap">
@@ -407,7 +407,7 @@ document.getElementById("apts").innerHTML=apts.map((a,i)=>`<article class="apt">
  <ul class="spec">${a.s.slice(2).map(r=>`<li><span>${B(r[0],r[1])}</span><span>${B(r[2],r[3])}</span></li>`).join("")}</ul>
  <div class="acts"><a class="btn" href="#contatti" data-apt="${a.n}">${B("Chiedi per "+a.n,"Ask about "+a.n)}</a></div></div></article>`).join("");
 
-const out=[["giardino-panorama","Il giardino","The garden","m1"],["pergola-vista","La pergola","The pergola","m2"],["pergola","Sotto la pergola","Under the pergola","m3"],["giardino","Il prato","The lawn","m4"],["parcheggio","Il parcheggio","Parking","m5"]];
+const out=[["giardino-panorama","Il giardino","The garden","m1"],["pergola-vista","La pergola","The pergola","m2"],["pergola","Sotto la pergola","Under the pergola","m3"],["parcheggio","Il parcheggio","Parking","m4"]];
 apts.push({n:"Il Quercione",img:out.map(o=>o[0])});
 document.getElementById("mosaic").innerHTML=out.map((o,j)=>`<button class="${o[3]}" data-g="3" data-s="${j}"><img src="img/${o[0]}.jpg" alt="${o[1]}" loading="lazy"><em>${B(o[1],o[2])}</em></button>`).join("");
 
