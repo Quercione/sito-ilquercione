@@ -339,7 +339,9 @@ footer .logo{font:500 26px "Cormorant Garamond",serif;color:#efebe2}
 .fab.on{opacity:1;transform:none;pointer-events:auto}
 .fab::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brass)}
 .fab:hover{background:#1f261a}
-@media(max-width:600px){.fab{left:16px;right:16px;justify-content:center}}
+.fab{top:max(16px,env(safe-area-inset-top,0px));bottom:auto;transform:translateY(-16px);border-radius:999px;min-height:46px;padding:0 22px}
+.fab.on{transform:none}
+@media(max-width:600px){.fab{top:max(12px,env(safe-area-inset-top,0px));right:12px;min-height:42px;padding:0 18px;font-size:15px}}
 </style>
 <a class="fab" id="fab" href="#contatti"><span lang="it">Contatta</span><span lang="en">Contact us</span></a>
 <style>
