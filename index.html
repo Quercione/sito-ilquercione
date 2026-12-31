@@ -224,14 +224,20 @@ p{margin:0 0 1em;max-width:62ch}a{color:inherit}img{max-width:100%;display:block
     <div>
       <span class="kick"><span lang="it">Dintorni</span><span lang="en">Nearby</span></span>
       <h2><span lang="it">Nel cuore dell'Umbria</span><span lang="en">In the heart of Umbria</span></h2>
-      <p><span lang="it">Rivotorto è il punto di partenza per Assisi, Spello e i borghi della valle umbra. Distanze indicative in auto.</span><span lang="en">Rivotorto is the starting point for Assisi, Spello and the villages of the Umbrian valley. Approximate driving distances.</span></p>
+      <p><span lang="it">Rivotorto è il punto di partenza per Assisi, Spello e i borghi della valle umbra. Santa Maria degli Angeli e la Porziuncola sono a 3 km, Foligno a 14 km e l'aeroporto di Perugia a 15 minuti. Distanze indicative in auto.</span><span lang="en">Rivotorto is the starting point for Assisi, Spello and the villages of the Umbrian valley. Santa Maria degli Angeli and the Porziuncola are 3 km away, Foligno 14 km and Perugia airport 15 minutes. Approximate driving distances.</span></p>
       <div class="evbox">
         <span class="kick"><span lang="it">Eventi durante l'anno</span><span lang="en">Events through the year</span></span>
         <p><span lang="it">Calendimaggio, Infiorate di Spello, Umbria Jazz, Festival di Spoleto e altre feste, mese per mese.</span><span lang="en">Calendimaggio, Spello's Infiorate, Umbria Jazz, Spoleto Festival and more, month by month.</span></p>
         <a class="btn" href="/eventi/"><span lang="it">Scopri gli eventi</span><span lang="en">See the events</span> &nbsp;→</a>
       </div>
     </div>
-    <div class="places" id="places"></div>
+    <div class="places" id="places">
+      <div><div><h3>Assisi</h3><small><span lang="it">Basilica di San Francesco, Rocca Maggiore</span><span lang="en">St Francis' Basilica, Rocca Maggiore</span></small></div><b>4 km · 10 min</b></div>
+      <div><div><h3>Spello</h3><small><span lang="it">Borgo medievale tra le mura</span><span lang="en">Walled medieval village</span></small></div><b>8 km · 12 min</b></div>
+      <div><div><h3>Bevagna</h3><small><span lang="it">Borgo medievale e Mercato delle Gaite</span><span lang="en">Medieval village, Mercato delle Gaite</span></small></div><b>20 km · 25 min</b></div>
+      <div><div><h3>Perugia</h3><small><span lang="it">Capoluogo dell'Umbria</span><span lang="en">Umbria's capital</span></small></div><b>25 km · 25 min</b></div>
+      <div><div><h3>Montefalco</h3><small><span lang="it">Le cantine del Sagrantino</span><span lang="en">Sagrantino wineries</span></small></div><b>25 km · 30 min</b></div>
+    </div>
   </div>
 </section>
 
@@ -413,8 +419,6 @@ const out=[["giardino-panorama","Il giardino","The garden","m1"],["pergola","Sot
 apts.push({n:"Il Quercione",img:out.map(o=>o[0])});
 document.getElementById("mosaic").innerHTML=out.map((o,j)=>`<button class="${o[3]}" data-g="3" data-s="${j}"><img src="img/${o[0]}.jpg" alt="${o[1]}" loading="lazy"><em>${B(o[1],o[2])}</em></button>`).join("");
 
-const pl=[["Santa Maria degli Angeli","La Porziuncola","The Porziuncola","3 km · 6 min"],["Assisi","Basilica di San Francesco, Rocca Maggiore","St Francis' Basilica, Rocca Maggiore","4 km · 10 min"],["Spello","Borgo medievale tra le mura","Walled medieval village","8 km · 12 min"],["Aeroporto di Perugia","San Francesco d'Assisi","San Francesco d'Assisi airport","13 km · 15 min"],["Foligno","Città della Quintana","Home of the Quintana joust","14 km · 15 min"],["Bevagna","Borgo medievale e Mercato delle Gaite","Medieval village, Mercato delle Gaite","20 km · 25 min"],["Perugia","Capoluogo dell'Umbria","Umbria's capital","25 km · 25 min"],["Montefalco","Le cantine del Sagrantino","Sagrantino wineries","25 km · 30 min"]];
-document.getElementById("places").innerHTML=pl.filter(p=>p[3]!=="—").map(p=>`<div><div><h3>${p[0]}</h3><small>${B(p[1],p[2])}</small></div><b>${p[3]}</b></div>`).join("");
 
 const see=[["Assisi","Assisi","La Basilica di San Francesco con gli affreschi di Giotto, la Rocca Maggiore e le vie in pietra rosa del Subasio.","The Basilica of St Francis with Giotto's frescoes, the Rocca Maggiore and the pink-stone streets."],
 ["Santa Maria degli Angeli","Santa Maria degli Angeli","La grande basilica che custodisce la Porziuncola, la piccola chiesa dove nacque il movimento francescano.","The great basilica that holds the Porziuncola, the tiny church where the Franciscan movement began."],
